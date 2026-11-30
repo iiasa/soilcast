@@ -10,7 +10,7 @@ from soilcast.ensemble import load_model
 model = load_model()
 ```
 
-This repository accompanies the **ECML-PKDD 2026 Demo paper**.
+This repository accompanies the **CIKM 2026 Demo paper**.
 
 ---
 
