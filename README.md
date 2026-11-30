@@ -10,7 +10,15 @@ from soilcast.ensemble import load_model
 model = load_model()
 ```
 
-This repository accompanies the **CIKM 2026 Demo paper**.
+This repository accompanies the **CIKM 2026 Demo paper**:
+
+Oberleitner, T., Skalský, R., Balkovič, J. and Baklanov, A. (2026). SoilCast: An Interactive Machine-Learning System for Forecasting Soil Health under Climate and Management Scenarios. In Proceedings of the 35th ACM International Conference on Information and Knowledge Management (pp. 9209–9212). Association for Computing Machinery.
+
+---
+
+## Training data
+
+The aggregated EPIC-IIASA simulation data used to train the SoilCast models are publicly available on Zenodo: https://zenodo.org/records/24674783.
 
 ---
 
